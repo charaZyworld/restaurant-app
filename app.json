@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "restaurant-app",
-    "slug": "restaurant-app",
-    "version": "1.0.0",
-    "orientation": "portrait",
+   "name": "restaurant-app",
+  "slug": "restaurant-app",
+  "version": "1.0.0",
+  "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
@@ -25,6 +25,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+   "plugins": [
+    "expo-router",
+    "expo-web-browser"
+  ]
   }
 }
